@@ -1,6 +1,8 @@
 # Advent of Code 2026 
 
-My solutions for [Advent of Code 2026](https://adventofcode.com/2026). No AI whatsover was used to solve these puzzles 🚫🤖
+My solutions for [Advent of Code 2026](https://adventofcode.com/2026) 🎄 
+
+No AI whatsover was used to solve these puzzles 🚫🤖
 
 ```
        SEASONS GREETINGS and the best for the NEW YEAR!
