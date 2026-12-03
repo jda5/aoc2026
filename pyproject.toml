@@ -15,3 +15,16 @@ aoc2026 = "aoc2026:main"
 [build-system]
 requires = ["uv_build>=0.12.23,<0.13.0"]
 build-backend = "uv_build"
+
+[tool.ruff]
+src = ["puzzles"]
+
+[tool.ruff.lint.per-file-ignores]
+"puzzles/[0-9]*.py" = ["N999"]
+
+[tool.pylint.main]
+source-roots = ["puzzles"]
+
+[tool.pylint.basic]
+# Allow numeric day modules (01, 02, ...) alongside normal snake_case names.
+module-rgx = "([0-9]{2}|[a-z_][a-z0-9_]*)$"
