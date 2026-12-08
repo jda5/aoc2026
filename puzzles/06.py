@@ -46,13 +46,11 @@ def parse_lights() -> list[Light]:
 
 
 def get_corner(lights: list[Light]) -> Light:
-    corner: Light | None = None
     for light in lights:
         if len(light.connections) == 2:
             return light
 
-    if corner is None:
-        raise RuntimeError("unable to find corner")
+    raise RuntimeError("unable to find corner")
 
 
 def translate(lights: list[Light], trans: tuple[int, int]):
@@ -177,7 +175,7 @@ def puzzle_two(lights: list[Light]):
 
     for _ in range(2):
         reflect(references)
-        for _ in range(3):
+        for _ in range(4):
             one = references[0].pos
             trans = (targets[0][0] - one[0], targets[0][1] - one[1])
 
